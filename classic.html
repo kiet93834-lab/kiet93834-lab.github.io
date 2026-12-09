@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huỳnh Tuấn Kiệt — CV</title>
+    <meta name="description" content="CV Nhân viên EHS - Huỳnh Tuấn Kiệt. Kinh nghiệm vận hành EHS nhà máy, hồ sơ môi trường, an toàn hóa chất và kiểm kê khí nhà kính ISO 14064-1.">
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #1f2328;
+            --border-color: #d0d7de;
+            --link-color: #0969da;
+            --header-bg: #f6f8fa;
+            --badge-bg: #afb8c133;
+            --mono-font: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #0d1117;
+                --text-color: #e6edf3;
+                --border-color: #30363d;
+                --link-color: #2f81f7;
+                --header-bg: #161b22;
+                --badge-bg: #6e768166;
+            }
+        }
+        [data-theme="light"] {
+            --bg-color: #ffffff;
+            --text-color: #1f2328;
+            --border-color: #d0d7de;
+            --header-bg: #f6f8fa;
+            --badge-bg: #afb8c133;
+        }
+        [data-theme="dark"] {
+            --bg-color: #0d1117;
+            --text-color: #e6edf3;
+            --border-color: #30363d;
+            --header-bg: #161b22;
+            --badge-bg: #6e768166;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+            font-size: 14px;
+            line-height: 1.5;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            max-width: 860px;
+            width: 100%;
+        }
+        header {
+            text-align: left;
+            margin-bottom: 24px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 16px;
+        }
+        h1 { font-size: 32px; font-weight: 600; margin: 0; }
+        .role { font-size: 18px; color: #656d76; margin: 4px 0 12px; }
+        .contact-info { display: flex; flex-wrap: wrap; gap: 12px; font-size: 14px; }
+        .contact-item { display: flex; align-items: center; gap: 4px; }
+        a { color: var(--link-color); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin: 24px 0 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .section { margin-bottom: 24px; }
+        .item { margin-bottom: 16px; }
+        .item-title { font-weight: 600; font-size: 16px; display: block; }
+        .item-meta { font-size: 13px; color: #656d76; margin-bottom: 4px; display: block; }
+        ul { padding-left: 20px; margin: 8px 0; }
+        li { margin-bottom: 4px; }
+        .badge-container { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+        .badge {
+            font-family: var(--mono-font);
+            font-size: 12px;
+            background: var(--badge-bg);
+            padding: 2px 8px;
+            border-radius: 2em;
+            border: 1px solid var(--border-color);
+            display: inline-block;
+        }
+        .theme-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: var(--header-bg);
+            border: 1px solid var(--border-color);
+            padding: 8px;
+            border-radius: 6px;
+            cursor: pointer;
+            color: var(--text-color);
+            z-index: 100;
+        }
+        @media print {
+            @page { size: A4; margin: 12mm; }
+            body { padding: 0; background: white; color: black; font-size: 10.5pt; }
+            .container { max-width: 100%; }
+            .theme-toggle { display: none; }
+            h2 { border-bottom: 1px solid #d0d7de; }
+            .item-meta { color: #444; }
+            .badge { border: 1px solid #ccc; background: #eee; color: black; }
+        }
+        svg { fill: currentColor; }
+    </style>
+<style id="print-tight">
+@media print{
+  @page{size:A4;margin:9mm}
+  html,body{background:#fff!important;color:#111!important;font-size:9.7pt!important;line-height:1.34!important}
+  header{margin-bottom:5px!important}
+  h1{font-size:19pt!important;margin:0 0 2px!important}
+  h2{font-size:10.6pt!important;margin:6px 0 2px!important;padding-bottom:1px!important}
+  h3,p,li{font-size:9.7pt!important;margin:1.5px 0!important}
+  ul{margin:1.5px 0!important;padding-left:13px!important}
+  .badge-container{display:none!important}
+  section,article{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+    <button class="theme-toggle" onclick="toggleTheme()" title="Đổi màu nền">
+        <svg height="16" viewBox="0 0 16 16" width="16"><path d="M8 12.25A4.25 4.25 0 1 1 8 3.75a4.25 4.25 0 0 1 0 8.5Zm0-1.5a2.75 2.75 0 1 0 0-5.5 2.75 2.75 0 0 0 0 5.5Zm-6.75-2.75a.75.75 0 0 1 .75-.75h1.25a.75.75 0 0 1 0 1.5H2a.75.75 0 0 1-.75-.75Zm11.5 0a.75.75 0 0 1 .75-.75h1.25a.75.75 0 0 1 0 1.5H13.5a.75.75 0 0 1-.75-.75ZM8 1.25a.75.75 0 0 1 .75.75v1.25a.75.75 0 0 1-1.5 0V2a.75.75 0 0 1 .75-.75ZM8 11.5a.75.75 0 0 1 .75.75v1.25a.75.75 0 0 1-1.5 0V12.25a.75.75 0 0 1 .75-.75ZM3.75 3.75a.75.75 0 0 1 1.06 0l.884.884a.75.75 0 0 1-1.06 1.06l-.884-.884a.75.75 0 0 1 0-1.06Zm7.424 7.424a.75.75 0 0 1 1.06 0l.884.884a.75.75 0 0 1-1.06 1.06l-.884-.884a.75.75 0 0 1 0-1.06Zm0-8.484a.75.75 0 0 1 0 1.06l-.884.884a.75.75 0 0 1-1.06-1.06l.884-.884a.75.75 0 0 1 1.06 0Zm-8.484 8.484a.75.75 0 0 1 0 1.06l-.884.884a.75.75 0 0 1-1.06-1.06l.884-.884a.75.75 0 0 1 1.06 0Z"></path></svg>
+    </button>
+    <div class="container">
+        <header>
+            <h1>HUỲNH TUẤN KIỆT</h1>
+            <div class="role">Nhân viên EHS — EHS nhà máy / Hỗ trợ dự án EPCIC</div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <svg height="16" viewBox="0 0 16 16" width="16"><path d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.69 0 1.25.56 1.25 1.25v1.25h-13V3.25C1.25 2.56 1.81 2 2.5 2H3.75V.75A.75.75 0 0 1 4.75 0Zm8.5 4.5v10.25c0 .69-.56 1.25-1.25 1.25H2.5c-.69 0-1.25-.56-1.25-1.25V4.5ZM11 7H5v2h6V7Z"></path></svg>
+                    07/06/2002
+                </div>
+                <div class="contact-item">
+                    <svg height="16" viewBox="0 0 16 16" width="16"><path d="M1.75 2h12.5c.966 0 1.75.784 1.75 1.75v8.5A1.75 1.75 0 0 1 14.25 14H1.75A1.75 1.75 0 0 1 0 12.25v-8.5C0 2.784.784 2 1.75 2ZM1.5 12.25c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25v-8.5a.25.25 0 0 0-.25-.25H1.75a.25.25 0 0 0-.25.25v8.5Zm.5-7.5 5.47 3.593a1 1 0 0 0 1.06 0L14 4.75v1.5l-5.47 3.593a2.5 2.5 0 0 1-2.65 0L1.5 6.25v-1.5Z"></path></svg>
+                    <a href="mailto:ktor93834@gmail.com">ktor93834@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <svg height="16" viewBox="0 0 16 16" width="16"><path d="M3.656 4.548a1.47 1.47 0 1 0-2.08 2.08c.003.002.005.003.008.005l3.58 3.581c.07.07.186.07.256 0l3.58-3.58c.003-.002.005-.003.008-.005a1.47 1.47 0 1 0-2.08-2.08L5.25 6.223V1.75a.75.75 0 0 0-1.5 0v4.473L3.656 4.548ZM4.5 10.5h1.5a.75.75 0 0 1 0 1.5H4.5v1.25c0 .414.336.75.75.75h10a.75.75 0 0 0 .75-.75V4.75a.75.75 0 0 0-.75-.75H13.5a.75.75 0 0 1 0-1.5h1.75c.828 0 1.5.672 1.5 1.5v8.5c0 .828-.672 1.5-1.5 1.5h-10A2.25 2.25 0 0 1 3 11.75V10.5Z"></path></svg>
+                    <a href="tel:+84838878306">0838 878 306</a>
+                </div>
+                <div class="contact-item">
+                    <svg height="16" viewBox="0 0 16 16" width="16"><path d="m12.596 11.596-3.535 3.536a1.5 1.5 0 0 1-2.122 0l-3.535-3.536a6.5 6.5 0 1 1 9.192-9.193 6.5 6.5 0 0 1 0 9.193Zm-1.06-8.132a5 5 0 1 0-7.072 7.072L8 14.07l3.536-3.534a5 5 0 0 0-7.072-7.072ZM8 9a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"></path></svg>
+                    Số 133, Tỉnh lộ 2, Xã Củ Chi, TP. HCM
+                </div>
+            </div>
+            <div class="badge-container">
+                <span class="badge">EHS Specialist</span>
+                <span class="badge">ISO 14064-1</span>
+                <span class="badge">TOEIC 500</span>
+                <span class="badge">Environmental Management</span>
+            </div>
+        </header>
+
+        <section class="section">
+            <h2>Mục tiêu nghề nghiệp</h2>
+            <p>Vị trí EHS tại bãi chế tạo hoặc dự án EPCIC dầu khí, áp dụng ngay kinh nghiệm đang vận hành hệ thống EHS nhà máy: kiểm soát hồ sơ pháp lý, hồ sơ môi trường, chất thải nguy hại, an toàn hóa chất và huấn luyện an toàn. Mục tiêu 2–3 năm: EHS chuyên trách công trường, nắm hệ thống HSE của nhà thầu EPCIC và các tiêu chuẩn ISO 45001, ISO 14001.</p>
+        </section>
+
+        <section class="section">
+            <h2>Kinh nghiệm làm việc</h2>
+            <div class="item">
+                <span class="item-title">Nhân viên EHS — Thăng Long Biotech</span>
+                <span class="item-meta">Đức Hòa, Long An · 08/2026 – nay</span>
+                <ul>
+                    <li>**Hệ thống quản lý EHS:** xây dựng và duy trì quy trình EHS, cập nhật danh mục văn bản pháp luật mới; giữ tuân thủ Luật An toàn, vệ sinh lao động 84/2015/QH13 và Luật Bảo vệ môi trường 72/2020/QH14.</li><li>**Hồ sơ môi trường:** lập ĐTM / GPMT, báo cáo công tác bảo vệ môi trường định kỳ, báo cáo phí bảo vệ môi trường.</li><li>**Quan trắc:** phối hợp đơn vị quan trắc lấy mẫu định kỳ khí thải ống khói, nước thải, mùi; quản lý biên bản và kết quả quan trắc.</li><li>**Chất thải:** quản lý chất thải rắn, nước thải và chất thải nguy hại — phân định nguồn phát sinh, phân loại, lưu giữ, chuyển giao và chứng từ.</li><li>**An toàn hóa chất:** duy trì SDS, danh mục và tủ hóa chất, dán nhãn GHS.</li><li>**Huấn luyện:** huấn luyện an toàn, vệ sinh lao động và phòng cháy chữa cháy, cứu nạn cứu hộ; xây dựng kịch bản, chủ trì diễn tập ứng phó sự cố.</li><li>**Rủi ro và sự cố:** đánh giá rủi ro (HIRA), điều tra sự cố và near-miss, theo dõi hành động khắc phục đến khi đóng.</li><li>**Khí nhà kính:** kiểm kê và báo cáo phát thải khí nhà kính (ISO 14064-1:2025).</li><li>**Làm việc bên ngoài:** làm việc với đơn vị quan trắc, nhà thầu thu gom chất thải và cơ quan địa phương về môi trường, an toàn.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <span class="item-title">Hoàn thành nghĩa vụ quân sự — 2024 – 2026</span>
+                <span class="item-meta">Rèn luyện kỷ luật, chấp hành mệnh lệnh, làm việc theo quy trình trong điều kiện rủi ro cao.</span>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Học vấn</h2>
+            <div class="item">
+                <span class="item-title">Cử nhân Quản lý Tài nguyên và Môi trường — xếp loại Khá</span>
+                <span class="item-meta">Trường Đại học Tài nguyên và Môi trường TP.HCM · 2024</span>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Chứng chỉ</h2>
+            <ul>
+                <li>Kiểm kê và báo cáo phát thải khí nhà kính theo ISO 14064-1:2025 — 11/09/2026</li><li>Ứng dụng Công nghệ Thông tin Cơ bản — 20/05/2024</li><li>TOEIC 500 — thi ngày 26/04/2023</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Kỹ năng & Công cụ</h2>
+            <div class="item">
+                <span class="item-title">Kỹ năng chuyên môn</span>
+                <p>Tuân thủ pháp lý và kiểm soát hồ sơ EHS · Hồ sơ môi trường (ĐTM / GPMT / báo cáo định kỳ) · Quản lý chất thải nguy hại · An toàn hóa chất (SDS, GHS) · HIRA và điều tra sự cố · Huấn luyện ATVSLĐ và PCCC · Diễn tập ứng phó sự cố · Kiểm kê khí nhà kính (ISO 14064-1) · Làm việc với cơ quan quản lý và nhà thầu</p>
+            </div>
+            <div class="item">
+                <span class="item-title">Tin học & Ngoại ngữ</span>
+                <p>MS Word, Excel, PowerPoint phục vụ báo cáo, sổ theo dõi và slide huấn luyện · Tiếng Anh: TOEIC 500, đọc hiểu tài liệu kỹ thuật · Công cụ số: dùng trợ lý AI (Hermes Agent) tra cứu pháp luật, soạn hồ sơ EHS, tính toán khí nhà kính và theo dõi CAPA.</p>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function setTheme(theme) {
+            document.documentElement.setAttribute('data-theme', theme);
+            localStorage.setItem('theme', theme);
+        }
+        function toggleTheme() {
+            const currentTheme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            setTheme(currentTheme === 'dark' ? 'light' : 'dark');
+        }
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme) setTheme(savedTheme);
+    </script>
+</body>
+</html>

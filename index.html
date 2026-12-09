@@ -3,222 +3,355 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Huỳnh Tuấn Kiệt — CV</title>
-    <meta name="description" content="CV Nhân viên EHS - Huỳnh Tuấn Kiệt. Kinh nghiệm vận hành EHS nhà máy, hồ sơ môi trường, an toàn hóa chất và kiểm kê khí nhà kính ISO 14064-1.">
+    <title>Huỳnh Tuấn Kiệt — EHS Specialist Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-color: #ffffff;
-            --text-color: #1f2328;
-            --border-color: #d0d7de;
-            --link-color: #0969da;
-            --header-bg: #f6f8fa;
-            --badge-bg: #afb8c133;
-            --mono-font: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace;
+            --bg: #ffffff; --fg: #111111; --muted: #6b7382; --sub: #98a1b0; --border: #e4e6ea; --panel: #13171c; --accent: #ffb020; --radius: 12px; --topbar-h: 60px; --container: 1080px; --font-main: 'Be Vietnam Pro', sans-serif; --font-mono: 'JetBrains Mono', monospace;
         }
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --bg-color: #0d1117;
-                --text-color: #e6edf3;
-                --border-color: #30363d;
-                --link-color: #2f81f7;
-                --header-bg: #161b22;
-                --badge-bg: #6e768166;
-            }
-        }
-        [data-theme="light"] {
-            --bg-color: #ffffff;
-            --text-color: #1f2328;
-            --border-color: #d0d7de;
-            --header-bg: #f6f8fa;
-            --badge-bg: #afb8c133;
-        }
-        [data-theme="dark"] {
-            --bg-color: #0d1117;
-            --text-color: #e6edf3;
-            --border-color: #30363d;
-            --header-bg: #161b22;
-            --badge-bg: #6e768166;
-        }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
-            font-size: 14px;
-            line-height: 1.5;
-            color: var(--text-color);
-            background-color: var(--bg-color);
-            margin: 0;
-            padding: 20px;
-            display: flex;
-            justify-content: center;
-        }
-        .container {
-            max-width: 860px;
-            width: 100%;
-        }
-        header {
-            text-align: left;
-            margin-bottom: 24px;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 16px;
-        }
-        h1 { font-size: 32px; font-weight: 600; margin: 0; }
-        .role { font-size: 18px; color: #656d76; margin: 4px 0 12px; }
-        .contact-info { display: flex; flex-wrap: wrap; gap: 12px; font-size: 14px; }
-        .contact-item { display: flex; align-items: center; gap: 4px; }
-        a { color: var(--link-color); text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        h2 {
-            font-size: 20px;
-            font-weight: 600;
-            margin: 24px 0 12px;
-            padding-bottom: 8px;
-            border-bottom: 1px solid var(--border-color);
-        }
-        .section { margin-bottom: 24px; }
-        .item { margin-bottom: 16px; }
-        .item-title { font-weight: 600; font-size: 16px; display: block; }
-        .item-meta { font-size: 13px; color: #656d76; margin-bottom: 4px; display: block; }
-        ul { padding-left: 20px; margin: 8px 0; }
-        li { margin-bottom: 4px; }
-        .badge-container { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-        .badge {
-            font-family: var(--mono-font);
-            font-size: 12px;
-            background: var(--badge-bg);
-            padding: 2px 8px;
-            border-radius: 2em;
-            border: 1px solid var(--border-color);
-            display: inline-block;
-        }
-        .theme-toggle {
-            position: fixed;
-            top: 20px;
-            right: 20px;
-            background: var(--header-bg);
-            border: 1px solid var(--border-color);
-            padding: 8px;
-            border-radius: 6px;
-            cursor: pointer;
-            color: var(--text-color);
-            z-index: 100;
-        }
-        @media print {
-            @page { size: A4; margin: 12mm; }
-            body { padding: 0; background: white; color: black; font-size: 10.5pt; }
-            .container { max-width: 100%; }
-            .theme-toggle { display: none; }
-            h2 { border-bottom: 1px solid #d0d7de; }
-            .item-meta { color: #444; }
-            .badge { border: 1px solid #ccc; background: #eee; color: black; }
-        }
-        svg { fill: currentColor; }
-    </style>
-<style id="print-tight">
-@media print{
-  @page{size:A4;margin:9mm}
-  html,body{background:#fff!important;color:#111!important;font-size:9.7pt!important;line-height:1.34!important}
-  header{margin-bottom:5px!important}
-  h1{font-size:19pt!important;margin:0 0 2px!important}
-  h2{font-size:10.6pt!important;margin:6px 0 2px!important;padding-bottom:1px!important}
-  h3,p,li{font-size:9.7pt!important;margin:1.5px 0!important}
-  ul{margin:1.5px 0!important;padding-left:13px!important}
-  .badge-container{display:none!important}
-  section,article{break-inside:avoid}
+        html[data-theme="dark"] { --bg: #0c0f12; --fg: #f1f1f1; --muted: #98a1b0; --sub: #6b7382; --border: #2a2d32; --panel: #1a1e23; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: var(--font-main); background: var(--bg); color: var(--fg); line-height: 1.6; overflow-x: hidden; transition: background 0.3s, color 0.3s; }
+        .container { max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+        .mono { font-family: var(--font-mono); font-size: 0.85em; }
+        .rv { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+        .rv.active { opacity: 1; transform: translateY(0); }
+        #topbar { position: fixed; top: 0; left: 0; right: 0; height: var(--topbar-h); background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); z-index: 1000; display: flex; align-items: center; }
+        html[data-theme="dark"] #topbar { background: rgba(12, 15, 18, 0.8); }
+        #scroll-progress { position: absolute; top: 0; left: 0; height: 2px; background: var(--accent); width: 0%; transition: width 0.1s; }
+        .nav-inner { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+        .brand { display: flex; align-items: center; gap: 12px; }
+        .brand-icon { width: 32px; height: 32px; background: #000; color: #fff; display: flex; align-items: center; justify-content: center; border-radius: 6px; font-weight: 700; }
+        .nav-links { display: flex; gap: 24px; }
+        .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.9rem; font-weight: 500; transition: color 0.2s; }
+        .nav-links a.active { color: var(--fg); }
+        .nav-actions { display: flex; gap: 12px; }
+        .btn-icon { background: none; border: 1px solid var(--border); width: 34px; height: 34px; border-radius: 8px; cursor: pointer; color: var(--fg); display: flex; align-items: center; justify-content: center; }
+        #hero { padding: 140px 0 80px; position: relative; overflow: hidden; border-bottom: 1px solid var(--border); }
+        #hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(255, 176, 32, 0.08) 0%, transparent 50%), linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px); background-size: 100% 100%, 56px 56px, 56px 56px; z-index: -1; opacity: 0.4; }
+        .kicker { color: var(--muted); letter-spacing: 0.1em; display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+        .kicker::after { content: ''; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; }
+        h1 { font-size: clamp(38px, 7vw, 74px); font-weight: 800; line-height: 1.1; margin-bottom: 20px; }
+        h1 span { color: var(--sub); }
+        .role { font-size: 1.5rem; font-weight: 600; color: var(--muted); margin-bottom: 24px; }
+        .sub-hero { max-width: 600px; color: var(--muted); margin-bottom: 32px; font-size: 1.1rem; }
+        .chips { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
+        .chip { padding: 8px 16px; border: 1px solid var(--border); border-radius: 100px; display: flex; align-items: center; gap: 8px; font-size: 0.9rem; color: var(--muted); text-decoration: none; transition: border-color 0.2s, color 0.2s; }
+        .chip:hover { border-color: var(--accent); color: var(--fg); }
+        .chip svg { width: 16px; height: 16px; fill: currentColor; }
+        .hero-btns { display: flex; gap: 16px; }
+        .btn { padding: 12px 24px; border-radius: 10px; font-weight: 600; cursor: pointer; text-decoration: none; transition: transform 0.2s, opacity 0.2s; display: inline-flex; align-items: center; gap: 8px; font-size: 0.95rem; }
+        .btn-primary { background: var(--fg); color: var(--bg); border: none; }
+        .btn-secondary { background: transparent; color: var(--fg); border: 1px solid var(--border); }
+        .btn:hover { transform: translateY(-2px); opacity: 0.9; }
+        .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--border); border-radius: 20px; overflow: hidden; margin: -40px 0 80px; background: var(--bg); position: relative; z-index: 10; }
+        .stat-item { padding: 32px; border-right: 1px solid var(--border); text-align: center; }
+        .stat-item:last-child { border-right: none; }
+        .stat-num { font-size: 2.5rem; font-weight: 700; color: var(--fg); margin-bottom: 4px; }
+        .stat-label { font-size: 0.85rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 500; }
+        section { padding: 80px 0; border-bottom: 1px solid var(--border); }
+        .section-head { display: flex; align-items: center; gap: 16px; margin-bottom: 48px; }
+        .section-num { width: 40px; height: 40px; border: 1px solid var(--border); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 600; }
+        h2 { font-size: 2rem; font-weight: 700; }
+        .lede { font-size: 1.4rem; font-weight: 500; color: var(--fg); line-height: 1.5; max-width: 900px; }
+        mark { background: rgba(255, 176, 32, 0.15); color: inherit; padding: 0 4px; border-radius: 4px; }
+        .exp-card { background: var(--panel); border-radius: 24px; padding: 48px; color: #fff; position: relative; }
+        .exp-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 40px; }
+        .exp-title h3 { font-size: 1.8rem; margin-bottom: 8px; color: #fff; }
+        .company { color: var(--accent); font-weight: 600; font-size: 1.1rem; }
+        .time { color: var(--sub); font-weight: 500; }
+        .exp-meta { display: flex; gap: 12px; margin-top: 16px; }
+        .tag { background: rgba(255,255,255,0.05); padding: 4px 12px; border-radius: 100px; font-size: 0.8rem; color: #ccc; }
+        .tasks-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 48px; }
+        .task-item { background: rgba(255,255,255,0.03); border-radius: 16px; padding: 24px; border-left: 2px solid transparent; transition: all 0.3s; }
+        .task-item:hover { background: rgba(255,255,255,0.06); transform: translateX(8px); border-left-color: var(--accent); }
+        .task-num { color: var(--accent); font-weight: 600; margin-bottom: 12px; display: block; }
+        .task-item h4 { font-size: 1.1rem; margin-bottom: 8px; color: #fff; }
+        .task-item p { font-size: 0.95rem; color: #999; }
+        .edu-card { border: 1px solid var(--border); border-radius: 20px; padding: 32px; display: flex; gap: 24px; }
+        .edu-icon { width: 60px; height: 60px; background: #000; color: #fff; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 700; text-align: center; }
+        .edu-info h3 { font-size: 1.3rem; margin-bottom: 4px; }
+        .edu-sub { color: var(--muted); font-size: 1rem; }
+        .certs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .cert-card { border: 1px solid var(--border); border-radius: 16px; padding: 24px; cursor: pointer; transition: all 0.3s; position: relative; }
+        .cert-card:hover { border-color: var(--accent); transform: translateY(-4px); }
+        .cert-tag { font-size: 0.7rem; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; display: block; }
+        .cert-card h4 { font-size: 1rem; margin-bottom: 8px; padding-right: 24px; }
+        .cert-desc { font-size: 0.85rem; color: var(--muted); }
+        .cert-plus { position: absolute; top: 24px; right: 24px; color: var(--muted); transition: transform 0.3s; }
+        .cert-card:hover .cert-plus { transform: rotate(90deg); color: var(--accent); }
+        dialog { border: none; border-radius: 20px; padding: 40px; max-width: 500px; width: 90%; background: var(--bg); color: var(--fg); box-shadow: 0 20px 50px rgba(0,0,0,0.2); margin: auto; }
+        dialog::backdrop { background: rgba(0,0,0,0.6); backdrop-filter: blur(4px); }
+        .dialog-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+        .dialog-close { background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--muted); }
+        .dialog-body { font-size: 1rem; }
+        .dialog-body p { margin-bottom: 12px; }
+        .dialog-body strong { color: var(--accent); }
+        .dialog-note { font-size: 0.8rem; color: var(--sub); margin-top: 32px; font-style: italic; }
+        footer { padding: 60px 0; text-align: center; border-top: 1px solid var(--border); }
+        .footer-brand { font-size: 1.5rem; font-weight: 800; margin-bottom: 8px; }
+        .footer-copy { color: var(--muted); font-size: 0.9rem; margin-bottom: 16px; }
+        .footer-email { color: var(--fg); font-weight: 500; text-decoration: none; }
+        #toast { position: fixed; bottom: 32px; left: 50%; transform: translateX(-50%) translateY(100px); background: #000; color: #fff; padding: 12px 24px; border-radius: 100px; font-size: 0.9rem; font-weight: 500; transition: transform 0.3s cubic-out; z-index: 2000; }
+        #toast.show { transform: translateX(-50%) translateY(0); }
+
+        
+    
+
+
+
+
+
+
+
+
+
+
+
+</style>
+
+
+
+
+<style id="print-optimized">
+@media print {
+    @page { size: A4; margin: 7mm 9mm; }
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; transition: none !important; animation: none !important; }
+    body { font-size: 8.6pt; line-height: 1.3; color: #111; background: #fff; font-family: 'Be Vietnam Pro', sans-serif; }
+    
+    #topbar, .nav-actions, .hero-btns, .cert-plus, .btn-icon, #toast, #scroll-progress, .dialog-close, dialog { display: none !important; }
+    
+    .container { max-width: 100% !important; width: 100% !important; margin: 0 !important; padding: 0 !important; }
+    
+    #hero { padding: 4pt 0 12pt 0 !important; border-bottom: 2px solid #ffb020 !important; margin-bottom: 12pt !important; }
+    #hero::before { display: none !important; }
+    h1 { font-size: 23pt !important; margin-bottom: 4pt !important; color: #000 !important; }
+    h1 span { color: #666 !important; }
+    .role { font-size: 12.5pt !important; margin-bottom: 6pt !important; color: #333 !important; }
+    .sub-hero { font-size: 9pt !important; margin-bottom: 8pt !important; max-width: none !important; }
+    
+    .chips { display: flex !important; flex-wrap: wrap !important; gap: 6pt !important; margin-bottom: 10pt !important; }
+    .chip { border: 0.8px solid #ccc !important; padding: 2pt 6pt !important; font-size: 8pt !important; color: #333 !important; text-decoration: none !important; border-radius: 4pt !important; }
+    
+    .stats-grid { display: grid !important; grid-template-columns: repeat(4, 1fr) !important; gap: 0 !important; margin: 0 0 15pt 0 !important; border: 1px solid #eee !important; border-radius: 0 !important; }
+    .stat-item { padding: 10pt !important; border-right: 1px solid #eee !important; }
+    .stat-num { font-size: 17pt !important; color: #000 !important; font-weight: bold !important; }
+    .stat-label { font-size: 7.2pt !important; color: #666 !important; }
+    
+    section { padding: 10pt 0 !important; border-bottom: 1px solid #eee !important; clear: both; display: block !important; }
+    .section-head { margin-bottom: 8pt !important; }
+    .section-num { display: none !important; }
+    h2 { font-size: 14.5pt !important; border-left: 4pt solid #ffb020; padding-left: 8pt !important; margin-bottom: 4pt !important; }
+    
+    .lede { font-size: 9.2pt !important; line-height: 1.35 !important; }
+    
+    .exp-card { background: #fff !important; color: #000 !important; padding: 0 !important; }
+    .exp-header { margin-bottom: 10pt !important; }
+    .exp-title h3 { font-size: 13.5pt !important; color: #000 !important; margin-bottom: 3pt !important; }
+    .company { color: #d97706 !important; font-size: 10pt !important; margin-bottom: 5pt !important; }
+    .tag { border: 0.8px solid #ddd !important; color: #555 !important; font-size: 7.2pt !important; padding: 1.5pt 5pt !important; margin-right: 4pt !important; display: inline-block !important; background: none !important; }
+    
+    .tasks-grid { 
+        display: block !important; 
+        width: 100%;
+        clear: both;
+        margin-top: 10pt !important;
+    }
+    .task-item { 
+        float: left; width: 48.5%; min-height: 85pt;
+        background: #fff !important; border: 1px solid #eee !important; 
+        padding: 7pt !important; margin: 0.5% !important;
+        page-break-inside: avoid !important; break-inside: avoid !important;
+        transform: none !important; opacity: 1 !important;
+    }
+    .tasks-grid::after { content: ""; display: block; clear: both; }
+    .task-num { font-size: 8pt !important; color: #ffb020 !important; font-weight: bold !important; margin-bottom: 3pt !important; }
+    .task-item h4 { font-size: 9.2pt !important; color: #000 !important; margin-bottom: 3pt !important; }
+    .task-item p { font-size: 8.2pt !important; color: #444 !important; line-height: 1.25 !important; }
+    
+    /* Trang 2: Tăng padding để lấp đầy */
+    section#hoc-van, section#chung-chi { padding: 25pt 0 !important; }
+    .edu-card { padding: 20pt !important; gap: 20pt !important; border: 1px solid #eee !important; margin-top: 10pt !important; }
+    .edu-icon { background: #111 !important; color: #fff !important; width: 45pt !important; height: 45pt !important; font-size: 7pt !important; border-radius: 8pt !important; }
+    
+    .certs-grid { display: block !important; width: 100%; clear: both; margin-top: 15pt !important; }
+    .cert-card { 
+        float: left; width: 32%; margin: 0.6%;
+        padding: 10pt !important; border: 1px solid #eee !important;
+        min-height: 110pt; /* Tăng cao */
+        page-break-inside: avoid !important; break-inside: avoid !important;
+        background: #fff !important;
+    }
+    .certs-grid::after { content: ""; display: block; clear: both; }
+    .cert-tag { font-size: 7pt !important; color: #888 !important; }
+    .cert-card h4 { font-size: 9pt !important; color: #000 !important; margin-bottom: 5pt !important; }
+    .cert-desc { font-size: 8.2pt !important; color: #555 !important; line-height: 1.25 !important; }
+    
+    .rv { opacity: 1 !important; transform: none !important; visibility: visible !important; }
+    footer { padding: 40pt 0 !important; border-top: 1px solid #eee !important; margin-top: 30pt !important; }
 }
 </style>
+
+
+
+
 </head>
-<body>
-    <button class="theme-toggle" onclick="toggleTheme()" title="Đổi màu nền">
-        <svg height="16" viewBox="0 0 16 16" width="16"><path d="M8 12.25A4.25 4.25 0 1 1 8 3.75a4.25 4.25 0 0 1 0 8.5Zm0-1.5a2.75 2.75 0 1 0 0-5.5 2.75 2.75 0 0 0 0 5.5Zm-6.75-2.75a.75.75 0 0 1 .75-.75h1.25a.75.75 0 0 1 0 1.5H2a.75.75 0 0 1-.75-.75Zm11.5 0a.75.75 0 0 1 .75-.75h1.25a.75.75 0 0 1 0 1.5H13.5a.75.75 0 0 1-.75-.75ZM8 1.25a.75.75 0 0 1 .75.75v1.25a.75.75 0 0 1-1.5 0V2a.75.75 0 0 1 .75-.75ZM8 11.5a.75.75 0 0 1 .75.75v1.25a.75.75 0 0 1-1.5 0V12.25a.75.75 0 0 1 .75-.75ZM3.75 3.75a.75.75 0 0 1 1.06 0l.884.884a.75.75 0 0 1-1.06 1.06l-.884-.884a.75.75 0 0 1 0-1.06Zm7.424 7.424a.75.75 0 0 1 1.06 0l.884.884a.75.75 0 0 1-1.06 1.06l-.884-.884a.75.75 0 0 1 0-1.06Zm0-8.484a.75.75 0 0 1 0 1.06l-.884.884a.75.75 0 0 1-1.06-1.06l.884-.884a.75.75 0 0 1 1.06 0Zm-8.484 8.484a.75.75 0 0 1 0 1.06l-.884.884a.75.75 0 0 1-1.06-1.06l.884-.884a.75.75 0 0 1 1.06 0Z"></path></svg>
-    </button>
+<body data-theme="light">
+    <nav id="topbar">
+        <div id="scroll-progress"></div>
+        <div class="container nav-inner">
+            <div class="brand">
+                <div class="brand-icon mono">HTK</div>
+                <span class="mono">Hồ sơ năng lực</span>
+            </div>
+            <div class="nav-links">
+                <a href="#muc-tieu" class="nav-link">Mục tiêu</a>
+                <a href="#kinh-nghiem" class="nav-link">Kinh nghiệm</a>
+                <a href="#hoc-van" class="nav-link">Học vấn</a>
+                <a href="#chung-chi" class="nav-link">Chứng chỉ</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-icon" id="theme-toggle" title="Phím tắt: T"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sun"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="moon" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button>
+                <button class="btn-icon" onclick="window.print()" title="Phím tắt: P"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"></path><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg></button>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero">
+        <div class="container">
+            <div class="rv kicker mono">HỒ SƠ NĂNG LỰC · 2026</div>
+            <h1 class="rv">Huỳnh Tuấn <span>Kiệt</span></h1>
+            <div class="rv role">Chuyên viên An toàn – Sức khoẻ – Môi trường (EHS)</div>
+            <p class="rv sub-hero">Ứng tuyển vị trí EHS/HSE tại bãi chế tạo onshore – dự án KNG. Tự lập trọn bộ hồ sơ pháp lý môi trường và an toàn cho nhà máy đang vận hành.</p>
+            <div class="rv chips">
+                <a href="tel:+84838878306" class="chip"><svg viewBox="0 0 24 24"><path d="M20 15.5c-1.2 0-2.4-.2-3.6-.6-.3-.1-.7 0-1 .2l-2.2 2.2c-2.8-1.4-5.1-3.8-6.6-6.6l2.2-2.2c.3-.3.4-.7.2-1-.3-1.1-.5-2.3-.5-3.5 0-.6-.4-1-1-1H4c-.6 0-1 .4-1 1 0 9.4 7.6 17 17 17 .6 0 1-.4 1-1v-3.5c0-.6-.4-1-1-1z"/></svg> 0838 878 306</a>
+                <a href="mailto:ktor93834@gmail.com" class="chip"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg> ktor93834@gmail.com</a>
+                <div class="chip"><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5c-1.4 0-2.5-1.1-2.5-2.5S10.6 6.5 12 6.5s2.5 1.1 2.5 2.5-1.1 2.5-2.5 2.5z"/></svg> Đức Hoà, Long An</div>
+                <div class="chip"><svg viewBox="0 0 24 24"><path d="M12 2L4.5 20.29l.71.71L12 18l6.79 3 .71-.71L12 2z"/></svg> Sẵn sàng làm việc tại Vũng Tàu</div>
+            </div>
+            <div class="rv hero-btns">
+                <button class="btn btn-primary" onclick="window.print()">Tải PDF hồ sơ</button>
+                <button class="btn btn-secondary" onclick="copyEmail()">Sao chép email</button>
+                <a href="classic.html" class="btn btn-secondary">Bản CV cũ</a>
+            </div>
+        </div>
+    </header>
+
     <div class="container">
-        <header>
-            <h1>HUỲNH TUẤN KIỆT</h1>
-            <div class="role">Nhân viên EHS — EHS nhà máy / Hỗ trợ dự án EPCIC</div>
-            <div class="contact-info">
-                <div class="contact-item">
-                    <svg height="16" viewBox="0 0 16 16" width="16"><path d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.69 0 1.25.56 1.25 1.25v1.25h-13V3.25C1.25 2.56 1.81 2 2.5 2H3.75V.75A.75.75 0 0 1 4.75 0Zm8.5 4.5v10.25c0 .69-.56 1.25-1.25 1.25H2.5c-.69 0-1.25-.56-1.25-1.25V4.5ZM11 7H5v2h6V7Z"></path></svg>
-                    07/06/2002
-                </div>
-                <div class="contact-item">
-                    <svg height="16" viewBox="0 0 16 16" width="16"><path d="M1.75 2h12.5c.966 0 1.75.784 1.75 1.75v8.5A1.75 1.75 0 0 1 14.25 14H1.75A1.75 1.75 0 0 1 0 12.25v-8.5C0 2.784.784 2 1.75 2ZM1.5 12.25c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25v-8.5a.25.25 0 0 0-.25-.25H1.75a.25.25 0 0 0-.25.25v8.5Zm.5-7.5 5.47 3.593a1 1 0 0 0 1.06 0L14 4.75v1.5l-5.47 3.593a2.5 2.5 0 0 1-2.65 0L1.5 6.25v-1.5Z"></path></svg>
-                    <a href="mailto:ktor93834@gmail.com">ktor93834@gmail.com</a>
-                </div>
-                <div class="contact-item">
-                    <svg height="16" viewBox="0 0 16 16" width="16"><path d="M3.656 4.548a1.47 1.47 0 1 0-2.08 2.08c.003.002.005.003.008.005l3.58 3.581c.07.07.186.07.256 0l3.58-3.58c.003-.002.005-.003.008-.005a1.47 1.47 0 1 0-2.08-2.08L5.25 6.223V1.75a.75.75 0 0 0-1.5 0v4.473L3.656 4.548ZM4.5 10.5h1.5a.75.75 0 0 1 0 1.5H4.5v1.25c0 .414.336.75.75.75h10a.75.75 0 0 0 .75-.75V4.75a.75.75 0 0 0-.75-.75H13.5a.75.75 0 0 1 0-1.5h1.75c.828 0 1.5.672 1.5 1.5v8.5c0 .828-.672 1.5-1.5 1.5h-10A2.25 2.25 0 0 1 3 11.75V10.5Z"></path></svg>
-                    <a href="tel:+84838878306">0838 878 306</a>
-                </div>
-                <div class="contact-item">
-                    <svg height="16" viewBox="0 0 16 16" width="16"><path d="m12.596 11.596-3.535 3.536a1.5 1.5 0 0 1-2.122 0l-3.535-3.536a6.5 6.5 0 1 1 9.192-9.193 6.5 6.5 0 0 1 0 9.193Zm-1.06-8.132a5 5 0 1 0-7.072 7.072L8 14.07l3.536-3.534a5 5 0 0 0-7.072-7.072ZM8 9a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"></path></svg>
-                    Số 133, Tỉnh lộ 2, Xã Củ Chi, TP. HCM
-                </div>
-            </div>
-            <div class="badge-container">
-                <span class="badge">EHS Specialist</span>
-                <span class="badge">ISO 14064-1</span>
-                <span class="badge">TOEIC 500</span>
-                <span class="badge">Environmental Management</span>
-            </div>
-        </header>
-
-        <section class="section">
-            <h2>Mục tiêu nghề nghiệp</h2>
-            <p>Vị trí EHS tại bãi chế tạo hoặc dự án EPCIC dầu khí, áp dụng ngay kinh nghiệm đang vận hành hệ thống EHS nhà máy: kiểm soát hồ sơ pháp lý, hồ sơ môi trường, chất thải nguy hại, an toàn hóa chất và huấn luyện an toàn. Mục tiêu 2–3 năm: EHS chuyên trách công trường, nắm hệ thống HSE của nhà thầu EPCIC và các tiêu chuẩn ISO 45001, ISO 14001.</p>
-        </section>
-
-        <section class="section">
-            <h2>Kinh nghiệm làm việc</h2>
-            <div class="item">
-                <span class="item-title">Nhân viên EHS — Thăng Long Biotech</span>
-                <span class="item-meta">Đức Hòa, Long An · 08/2026 – nay</span>
-                <ul>
-                    <li>**Hệ thống quản lý EHS:** xây dựng và duy trì quy trình EHS, cập nhật danh mục văn bản pháp luật mới; giữ tuân thủ Luật An toàn, vệ sinh lao động 84/2015/QH13 và Luật Bảo vệ môi trường 72/2020/QH14.</li><li>**Hồ sơ môi trường:** lập ĐTM / GPMT, báo cáo công tác bảo vệ môi trường định kỳ, báo cáo phí bảo vệ môi trường.</li><li>**Quan trắc:** phối hợp đơn vị quan trắc lấy mẫu định kỳ khí thải ống khói, nước thải, mùi; quản lý biên bản và kết quả quan trắc.</li><li>**Chất thải:** quản lý chất thải rắn, nước thải và chất thải nguy hại — phân định nguồn phát sinh, phân loại, lưu giữ, chuyển giao và chứng từ.</li><li>**An toàn hóa chất:** duy trì SDS, danh mục và tủ hóa chất, dán nhãn GHS.</li><li>**Huấn luyện:** huấn luyện an toàn, vệ sinh lao động và phòng cháy chữa cháy, cứu nạn cứu hộ; xây dựng kịch bản, chủ trì diễn tập ứng phó sự cố.</li><li>**Rủi ro và sự cố:** đánh giá rủi ro (HIRA), điều tra sự cố và near-miss, theo dõi hành động khắc phục đến khi đóng.</li><li>**Khí nhà kính:** kiểm kê và báo cáo phát thải khí nhà kính (ISO 14064-1:2025).</li><li>**Làm việc bên ngoài:** làm việc với đơn vị quan trắc, nhà thầu thu gom chất thải và cơ quan địa phương về môi trường, an toàn.</li>
-                </ul>
-            </div>
-            <div class="item">
-                <span class="item-title">Hoàn thành nghĩa vụ quân sự — 2024 – 2026</span>
-                <span class="item-meta">Rèn luyện kỷ luật, chấp hành mệnh lệnh, làm việc theo quy trình trong điều kiện rủi ro cao.</span>
-            </div>
-        </section>
-
-        <section class="section">
-            <h2>Học vấn</h2>
-            <div class="item">
-                <span class="item-title">Cử nhân Quản lý Tài nguyên và Môi trường — xếp loại Khá</span>
-                <span class="item-meta">Trường Đại học Tài nguyên và Môi trường TP.HCM · 2024</span>
-            </div>
-        </section>
-
-        <section class="section">
-            <h2>Chứng chỉ</h2>
-            <ul>
-                <li>Kiểm kê và báo cáo phát thải khí nhà kính theo ISO 14064-1:2025 — 11/09/2026</li><li>Ứng dụng Công nghệ Thông tin Cơ bản — 20/05/2024</li><li>TOEIC 500 — thi ngày 26/04/2023</li>
-            </ul>
-        </section>
-
-        <section class="section">
-            <h2>Kỹ năng & Công cụ</h2>
-            <div class="item">
-                <span class="item-title">Kỹ năng chuyên môn</span>
-                <p>Tuân thủ pháp lý và kiểm soát hồ sơ EHS · Hồ sơ môi trường (ĐTM / GPMT / báo cáo định kỳ) · Quản lý chất thải nguy hại · An toàn hóa chất (SDS, GHS) · HIRA và điều tra sự cố · Huấn luyện ATVSLĐ và PCCC · Diễn tập ứng phó sự cố · Kiểm kê khí nhà kính (ISO 14064-1) · Làm việc với cơ quan quản lý và nhà thầu</p>
-            </div>
-            <div class="item">
-                <span class="item-title">Tin học & Ngoại ngữ</span>
-                <p>MS Word, Excel, PowerPoint phục vụ báo cáo, sổ theo dõi và slide huấn luyện · Tiếng Anh: TOEIC 500, đọc hiểu tài liệu kỹ thuật · Công cụ số: dùng trợ lý AI (Hermes Agent) tra cứu pháp luật, soạn hồ sơ EHS, tính toán khí nhà kính và theo dõi CAPA.</p>
-            </div>
-        </section>
+        <div class="rv stats-grid">
+            <div class="stat-item"><div class="stat-num mono" data-target="10">10</div><div class="stat-label">Nhóm trách nhiệm EHS</div></div>
+            <div class="stat-item"><div class="stat-num mono" data-target="6">6</div><div class="stat-label">Khu vực khoán</div></div>
+            <div class="stat-item"><div class="stat-num mono" data-target="136">136</div><div class="stat-label">Tín chỉ đại học</div></div>
+            <div class="stat-item"><div class="stat-num mono" data-target="3.15" data-float="2">3.15</div><div class="stat-label">ĐTB / 4.0</div></div>
+        </div>
     </div>
 
+    <section id="muc-tieu">
+        <div class="container">
+            <div class="rv section-head"><div class="section-num mono">01</div><h2>Mục tiêu nghề nghiệp</h2></div>
+            <p class="rv lede">Ứng tuyển vị trí <mark>EHS/HSE tại bãi chế tạo onshore – dự án KNG</mark>. Tự lập trọn bộ hồ sơ pháp lý môi trường và an toàn cho nhà máy đang vận hành; mạnh về <mark>kiểm tra hiện trường</mark>, nhận diện mối nguy, làm việc với nhà thầu và cơ quan quản lý. Sẵn sàng học hệ thống <mark>PTW/JSA</mark> và quy trình <mark>EPCIC</mark> của yard.</p>
+        </div>
+    </section>
+
+    <section id="kinh-nghiem">
+        <div class="container">
+            <div class="rv section-head"><div class="section-num mono">02</div><h2>Kinh nghiệm làm việc</h2></div>
+            <div class="rv exp-card">
+                <div class="exp-header"><div class="exp-title"><h3>Cán bộ EHS</h3><div class="company">Công ty TNHH Thăng Long Biotech — Đức Hoà, Long An</div><div class="exp-meta"><span class="tag">Nhà máy sản xuất</span><span class="tag">6 khu vực khoán</span><span class="tag">Phụ trách toàn bộ mảng môi trường & an toàn</span></div></div><div class="time mono">08/2026 — Nay</div></div>
+                <div class="tasks-grid">
+                    <div class="task-item"><span class="task-num mono">01</span><h4>Hệ thống quản lý EHS</h4><p>Xây dựng và duy trì quy trình EHS, cập nhật danh mục văn bản pháp luật mới; giữ tuân thủ pháp luật về an toàn, vệ sinh lao động và bảo vệ môi trường.</p></div>
+                    <div class="task-item"><span class="task-num mono">02</span><h4>Hồ sơ môi trường</h4><p>Lập ĐTM / GPMT, báo cáo công tác bảo vệ môi trường định kỳ, báo cáo phí bảo vệ môi trường.</p></div>
+                    <div class="task-item"><span class="task-num mono">03</span><h4>Quan trắc</h4><p>Phối hợp đơn vị quan trắc lấy mẫu định kỳ khí thải ống khói, nước thải, mùi; quản lý biên bản và kết quả quan trắc.</p></div>
+                    <div class="task-item"><span class="task-num mono">04</span><h4>Chất thải</h4><p>Quản lý chất thải rắn, nước thải và chất thải nguy hại — phân định nguồn phát sinh, phân loại, lưu giữ, chuyển giao và chứng từ.</p></div>
+                    <div class="task-item"><span class="task-num mono">05</span><h4>An toàn hoá chất</h4><p>Duy trì SDS, danh mục và tủ hoá chất, dán nhãn GHS.</p></div>
+                    <div class="task-item"><span class="task-num mono">06</span><h4>Huấn luyện</h4><p>Huấn luyện an toàn, vệ sinh lao động và phòng cháy chữa cháy, cứu nạn cứu hộ; xây dựng kịch bản, chủ trì diễn tập ứng phó sự cố.</p></div>
+                    <div class="task-item"><span class="task-num mono">07</span><h4>Rủi ro và sự cố</h4><p>Đánh giá rủi ro (HIRA), điều tra sự cố và sự cố suýt xảy ra (near-miss), theo dõi hành động khắc phục và phòng ngừa (CAPA) đến khi hoàn thành, xác nhận hiệu quả và đóng.</p></div>
+                    <div class="task-item"><span class="task-num mono">08</span><h4>Khí nhà kính</h4><p>Kiểm kê và báo cáo phát thải khí nhà kính (ISO 14064-1:2025).</p></div>
+                    <div class="task-item"><span class="task-num mono">09</span><h4>Làm việc bên ngoài</h4><p>Làm việc với các chi nhánh của Công ty TNHH Khoa Kỹ Sinh Vật Thăng Long, đơn vị quan trắc, nhà thầu thu gom chất thải và cơ quan địa phương về môi trường, an toàn.</p></div>
+                    <div class="task-item"><span class="task-num mono">10</span><h4>Giấy phép làm việc</h4><p>Quản lý giấy phép làm việc và các trang thiết bị có yêu cầu nghiêm ngặt về an toàn.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hoc-van">
+        <div class="container">
+            <div class="rv section-head"><div class="section-num mono">03</div><h2>Học vấn</h2></div>
+            <div class="rv edu-card"><div class="edu-icon">ĐH<br>TN&MT</div><div class="edu-info"><h3>Quản lý tài nguyên và môi trường</h3><div class="edu-sub">Đại học Tài nguyên và Môi trường TP. Hồ Chí Minh · Chuyên ngành An toàn, Sức khoẻ và Môi trường (EHS) · 2020 – 2024</div></div></div>
+        </div>
+    </section>
+
+    <section id="chung-chi">
+        <div class="container">
+            <div class="rv section-head"><div class="section-num mono">04</div><h2>Bằng cấp & Chứng chỉ</h2></div>
+            <div class="certs-grid">
+                <div class="rv cert-card" onclick="openCert('cert-a')"><span class="cert-tag mono">Văn bằng</span><h4>Bằng cử nhân</h4><p class="cert-desc">Quản lý tài nguyên & môi trường · ĐH TN&MT TP.HCM</p><div class="cert-plus">+</div></div>
+                <div class="rv cert-card" onclick="openCert('cert-b')"><span class="cert-tag mono">Học tập</span><h4>Bảng điểm tốt nghiệp</h4><p class="cert-desc">136 tín chỉ · ĐTB 3.15/4 · khoá luận 8.6 điểm A</p><div class="cert-plus">+</div></div>
+                <div class="rv cert-card" onclick="openCert('cert-c')"><span class="cert-tag mono">Chuyên môn</span><h4>Kiểm kê khí nhà kính</h4><p class="cert-desc">Tập huấn kiểm kê & báo cáo phát thải KNK · Sở Công Thương TP.HCM</p><div class="cert-plus">+</div></div>
+                <div class="rv cert-card" onclick="openCert('cert-d')"><span class="cert-tag mono">Tin học</span><h4>Ứng dụng CNTT cơ bản</h4><p class="cert-desc">ĐH TN&MT TP.HCM · 20/05/2024 · số 004940</p><div class="cert-plus">+</div></div>
+                <div class="rv cert-card" onclick="openCert('cert-e')"><span class="cert-tag mono">Ngoại ngữ</span><h4>Anh văn giao tiếp</h4><p class="cert-desc">Chứng chỉ Anh văn (TOEIC) · 500 điểm</p><div class="cert-plus">+</div></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container"><div class="footer-brand">HTK</div><div class="footer-copy">© 2026 Huỳnh Tuấn Kiệt — EHS Specialist Portfolio</div><a href="mailto:ktor93834@gmail.com" class="footer-email">ktor93834@gmail.com</a></div>
+    </footer>
+
+    <dialog id="cert-modal"><div class="dialog-header"><h3 id="modal-title">Chi tiết chứng chỉ</h3><button class="dialog-close" onclick="closeModal()">&times;</button></div><div id="modal-body" class="dialog-body"></div><div class="dialog-note">Thông tin trích từ hồ sơ gốc của ứng viên.</div></dialog>
+    <div id="toast">Đã sao chép email vào bộ nhớ!</div>
+
     <script>
-        function setTheme(theme) {
-            document.documentElement.setAttribute('data-theme', theme);
-            localStorage.setItem('theme', theme);
+        const themeBtn = document.getElementById('theme-toggle');
+        const sun = themeBtn.querySelector('.sun'); const moon = themeBtn.querySelector('.moon');
+        function setTheme(theme) { document.documentElement.setAttribute('data-theme', theme); localStorage.setItem('theme', theme); if (theme === 'dark') { sun.style.display = 'none'; moon.style.display = 'block'; } else { sun.style.display = 'block'; moon.style.display = 'none'; } }
+        themeBtn.addEventListener('click', () => setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'));
+        setTheme(localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop; const height = document.documentElement.scrollHeight - document.documentElement.clientHeight; const scrolled = (winScroll / height) * 100; document.getElementById("scroll-progress").style.width = scrolled + "%";
+            const sections = ['muc-tieu', 'kinh-nghiem', 'hoc-van', 'chung-chi']; let current = "";
+            sections.forEach(s => { const el = document.getElementById(s); if (window.scrollY >= el.offsetTop - 150) current = s; });
+            document.querySelectorAll('.nav-link').forEach(a => { a.classList.remove('active'); if (a.getAttribute('href') === '#' + current) a.classList.add('active'); });
+        });
+
+        const hero = document.getElementById('hero');
+        hero.addEventListener('pointermove', (e) => { const rect = hero.getBoundingClientRect(); const x = ((e.clientX - rect.left) / rect.width) * 100; const y = ((e.clientY - rect.top) / rect.height) * 100; hero.style.setProperty('--mx', `${x}%`); hero.style.setProperty('--my', `${y}%`); });
+
+        const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); }); }, { threshold: 0.1 });
+        document.querySelectorAll('.rv').forEach(el => observer.observe(el));
+
+        if (!window.matchMedia('print').matches) {
+            document.querySelectorAll('.stat-num').forEach(el => { el.dataset.val = el.innerText; el.innerText = "0"; });
+            const statsObserver = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { const el = entry.target.querySelector('.stat-num'); if (el && !el.dataset.done) { const target = parseFloat(el.dataset.val); const isFloat = el.dataset.float; let count = 0; const step = target / 90; const timer = setInterval(() => { count += step; if (count >= target) { count = target; clearInterval(timer); el.dataset.done = "true"; } el.innerText = isFloat ? count.toFixed(2) : Math.floor(count); }, 16); } } }); }, { threshold: 0.5 });
+            document.querySelectorAll('.stat-item').forEach(el => statsObserver.observe(el));
         }
-        function toggleTheme() {
-            const currentTheme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-            setTheme(currentTheme === 'dark' ? 'light' : 'dark');
-        }
-        const savedTheme = localStorage.getItem('theme');
-        if (savedTheme) setTheme(savedTheme);
-    </script>
+
+        function copyEmail() { navigator.clipboard.writeText('ktor93834@gmail.com'); const t = document.getElementById('toast'); t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 3000); }
+        const certs = { 'cert-a': { title: 'Bằng cử nhân', body: '<p><strong>Ngành:</strong> Quản lý tài nguyên & môi trường</p><p><strong>Chuyên ngành:</strong> An toàn, Sức khoẻ và Môi trường (EHS)</p><p><strong>Ngày cấp:</strong> 30/10/2024</p><p><strong>Số hiệu:</strong> B003447</p><p><strong>Xếp loại:</strong> Khá</p>' }, 'cert-b': { title: 'Bảng điểm tốt nghiệp', body: '<p><strong>Tổng tín chỉ:</strong> 136</p><p><strong>Điểm trung bình:</strong> 3.15 / 4.0</p><p><strong>Khoá luận tốt nghiệp:</strong> 8.6 điểm - loại A</p><p><strong>Ngày:</strong> 06/11/2024</p>' }, 'cert-c': { title: 'Kiểm kê khí nhà kính', body: '<p><strong>Nội dung:</strong> Tập huấn kiểm kê và báo cáo phát thải khí nhà kính</p><p><strong>Ứng dụng:</strong> Kiểm kê, báo cáo phát thải KNK theo ISO 14064-1:2025.</p>' }, 'cert-d': { title: 'Ứng dụng CNTT cơ bản', body: '<p><strong>Ngày cấp:</strong> 20/05/2024</p><p><strong>Số hiệu:</strong> 004940</p>' }, 'cert-e': { title: 'Anh văn giao tiếp', body: '<p><strong>Điểm:</strong> 500</p><p><strong>Kỹ năng:</strong> Giao tiếp trong môi trường làm việc.</p>' } };
+        const modal = document.getElementById('cert-modal');
+        function openCert(id) { document.getElementById('modal-title').innerText = certs[id].title; document.getElementById('modal-body').innerHTML = certs[id].body; modal.showModal(); }
+        function closeModal() { modal.close(); }
+        modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+        window.addEventListener('keydown', (e) => { if (e.key.toLowerCase() === 't') themeBtn.click(); if (e.key.toLowerCase() === 'p') window.print(); });
+    
+
+addEventListener('beforeprint',()=>{
+    document.querySelectorAll('.stat-num').forEach(el=>{
+        const target = el.dataset.target;
+        const dec = el.dataset.float || 0;
+        if(target) el.innerText = dec ? parseFloat(target).toFixed(dec) : target;
+    });
+    // Đảm bảo mọi khối .rv đều hiện
+    document.querySelectorAll('.rv').forEach(el => {
+        el.style.opacity = '1';
+        el.style.transform = 'none';
+        el.style.visibility = 'visible';
+    });
+});
+});
+</script>
 </body>
 </html>
