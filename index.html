@@ -110,6 +110,7 @@
 
 
 
+.cert-img{margin:10px 0 0}.cert-img img{width:100%;border-radius:8px;border:1px solid rgba(128,128,128,.3)}
 </style>
 
 
@@ -333,7 +334,7 @@
         function copyEmail() { navigator.clipboard.writeText('ktor93834@gmail.com'); const t = document.getElementById('toast'); t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 3000); }
         const certs = { 'cert-a': { title: 'Bằng cử nhân', body: '<p><strong>Ngành:</strong> Quản lý tài nguyên & môi trường</p><p><strong>Chuyên ngành:</strong> An toàn, Sức khoẻ và Môi trường (EHS)</p><p><strong>Ngày cấp:</strong> 30/10/2024</p><p><strong>Số hiệu:</strong> B003447</p><p><strong>Xếp loại:</strong> Khá</p>' }, 'cert-b': { title: 'Bảng điểm tốt nghiệp', body: '<p><strong>Tổng tín chỉ:</strong> 136</p><p><strong>Điểm trung bình:</strong> 3.15 / 4.0</p><p><strong>Khoá luận tốt nghiệp:</strong> 8.6 điểm - loại A</p><p><strong>Ngày:</strong> 06/11/2024</p>' }, 'cert-c': { title: 'Kiểm kê khí nhà kính', body: '<p><strong>Nội dung:</strong> Tập huấn kiểm kê và báo cáo phát thải khí nhà kính</p><p><strong>Ứng dụng:</strong> Kiểm kê, báo cáo phát thải KNK theo ISO 14064-1:2025.</p>' }, 'cert-d': { title: 'Ứng dụng CNTT cơ bản', body: '<p><strong>Ngày cấp:</strong> 20/05/2024</p><p><strong>Số hiệu:</strong> 004940</p>' }, 'cert-e': { title: 'Anh văn giao tiếp', body: '<p><strong>Điểm:</strong> 500</p><p><strong>Kỹ năng:</strong> Giao tiếp trong môi trường làm việc.</p>' } };
         const modal = document.getElementById('cert-modal');
-        function openCert(id) { document.getElementById('modal-title').innerText = certs[id].title; document.getElementById('modal-body').innerHTML = certs[id].body; modal.showModal(); }
+        function openCert(id) { document.getElementById('modal-title').innerText = certs[id].title; document.getElementById('modal-body').innerHTML = certs[id].body + '<figure class="cert-img"><img src="certs/'+id+'.jpg" alt="Anh chung chi" onerror="this.parentNode.remove()"></figure>'; modal.showModal(); }
         function closeModal() { modal.close(); }
         modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
         window.addEventListener('keydown', (e) => { if (e.key.toLowerCase() === 't') themeBtn.click(); if (e.key.toLowerCase() === 'p') window.print(); });
