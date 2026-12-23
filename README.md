@@ -1,5 +1,5 @@
 # HUỲNH TUẤN KIỆT
-### Nhân viên EHS — EHS nhà máy / Hỗ trợ dự án EPCIC
+### Cán bộ EHS — An toàn, Sức khoẻ & Môi trường nhà máy sản xuất
 
 <p align="center">
   <img src="https://img.shields.io/badge/ISO%2014064--1-2025-blue?style=flat-square" alt="ISO 14064-1">
@@ -9,11 +9,11 @@
 
 ---
 
-## 🎯 Mục tiêu nghề nghiệp
-Vị trí EHS tại bãi chế tạo hoặc dự án EPCIC dầu khí, áp dụng ngay kinh nghiệm đang vận hành hệ thống EHS nhà máy: kiểm soát hồ sơ pháp lý, hồ sơ môi trường, chất thải nguy hại, an toàn hóa chất và huấn luyện an toàn. Mục tiêu 2–3 năm: EHS chuyên trách công trường, nắm hệ thống HSE của nhà thầu EPCIC và các tiêu chuẩn ISO 45001, ISO 14001.
+## 🧭 Hồ sơ năng lực
+Chuyên trách EHS nhà máy sản xuất: kiểm soát hồ sơ pháp lý, hồ sơ môi trường, chất thải nguy hại, an toàn hóa chất và huấn luyện an toàn.
 
 ## 💼 Kinh nghiệm làm việc
-### Nhân viên EHS — Thăng Long Biotech
+### Cán bộ EHS — Thăng Long Biotech
 *Đức Hòa, Long An · 08/2026 – nay*
 - **Hệ thống quản lý EHS:** xây dựng và duy trì quy trình EHS, cập nhật danh mục văn bản pháp luật mới; giữ tuân thủ Luật An toàn, vệ sinh lao động 84/2015/QH13 và Luật Bảo vệ môi trường 72/2020/QH14.\n- **Hồ sơ môi trường:** lập ĐTM / GPMT, báo cáo công tác bảo vệ môi trường định kỳ, báo cáo phí bảo vệ môi trường.\n- **Quan trắc:** phối hợp đơn vị quan trắc lấy mẫu định kỳ khí thải ống khói, nước thải, mùi; quản lý biên bản và kết quả quan trắc.\n- **Chất thải:** quản lý chất thải rắn, nước thải và chất thải nguy hại — phân định nguồn phát sinh, phân loại, lưu giữ, chuyển giao và chứng từ.\n- **An toàn hóa chất:** duy trì SDS, danh mục và tủ hóa chất, dán nhãn GHS.\n- **Huấn luyện:** huấn luyện an toàn, vệ sinh lao động và phòng cháy chữa cháy, cứu nạn cứu hộ; xây dựng kịch bản, chủ trì diễn tập ứng phó sự cố.\n- **Rủi ro và sự cố:** đánh giá rủi ro (HIRA), điều tra sự cố và near-miss, theo dõi hành động khắc phục đến khi đóng.\n- **Khí nhà kính:** kiểm kê và báo cáo phát thải khí nhà kính (ISO 14064-1:2025).\n- **Làm việc bên ngoài:** làm việc với đơn vị quan trắc, nhà thầu thu gom chất thải và cơ quan địa phương về môi trường, an toàn.\n
 
@@ -32,4 +32,4 @@ Rèn luyện kỷ luật, chấp hành mệnh lệnh, làm việc theo quy trìn
 - **Tin học & Ngoại ngữ:** MS Word, Excel, PowerPoint phục vụ báo cáo, sổ theo dõi và slide huấn luyện · Tiếng Anh: TOEIC 500, đọc hiểu tài liệu kỹ thuật · Công cụ số: dùng trợ lý AI (Hermes Agent) tra cứu pháp luật, soạn hồ sơ EHS, tính toán khí nhà kính và theo dõi CAPA.
 
 ---
-🔗 [Xem bản web CV](https://<username>.github.io/)
+🔗 [Xem bản web CV](https://kiet93834-lab.github.io/)
